@@ -1,3 +1,4 @@
+#Introduction
 In order to make the most of the SCA logic brick system, the network system may be interacted with to/from the message layer. This is to ensure that controllers may be used without python code, and existing logic brick systems can be used with minimal changes. 
 
 The message layer leverages two different forms of message, according to their prefixes
