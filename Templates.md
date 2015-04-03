@@ -1,3 +1,4 @@
+#Introduction
 Despite the fact that this addon is inclined towards the logic brick system, it can be extended using network templates, where Python is required. Provided by default is the ability to run logic from a method without defining a controller to call such a method. 
 
 #Mixins And Inheritance
