@@ -15,7 +15,11 @@ class Movable(Actor):
     
     def move(self):
         """Callable method (using message subject "CALL_move" on a network object with the Movable class template)"""
+        # Update world position of object
         self.transform.world_position += Vector((0, 0.1, 0))
+
+        # Read value of game property
+        prop_value = self.get_property("prop")
         
     @LogicUpdateSignal.on_global
     def on_update(self, delta_time):
