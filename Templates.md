@@ -19,7 +19,7 @@ class Movable(Actor):
         self.transform.world_position += Vector((0, 0.1, 0))
 
         # Read value of game property
-        prop_value = self.bge.get_property("prop")
+        prop_value = self.bge_interface.get_property("prop")
         
     @LogicUpdateSignal.on_global
     def on_update(self, delta_time):
