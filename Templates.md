@@ -1,0 +1,22 @@
+Despite the fact that this addon is inclined towards the logic brick system, it can be extended using network templates, where Python is required. Provided by default is the ability to run logic from a method without defining a controller to call such a method. 
+
+#Mixins And Inheritance
+Network templates can be used as mixins and inherited from as Python classes, as long as they can be resolved in by the python MRO. 
+
+#Example template
+```python
+from game_system.signals import *
+from game_system.entities import *
+from network.replicable import Replicable
+from mathutils import *
+
+class Movable(Actor):
+    
+    def move(self):
+        """Callable method (using message subject "CALL_move" on a network object with the Movable class template)"""
+        self.transform.world_position += Vector((0, 0.1, 0))
+        
+    @LogicUpdateSignal.on_global
+    def on_update(self, delta_time):
+        print(delta_time)
+```
