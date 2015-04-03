@@ -1,0 +1,8 @@
+#Introduction
+GameObject properties can be replicated from server to client using network attributes. Any game property which is enabled for replication using this method cannot be replicated using RPC calls (to avoid unwanted feedback loops).
+Only primitive Python types can be replicated using this panel. If the value type of a property is modified from Python, then this may cause replication errors, and will not be considered good practice.
+
+
+#Interface
+* The speaker icon indicates whether a property is enabled for replication.
+* The "i" icon indicates whether a property should send a "NOTIFY" message when the client receives an update for this property (if it is replicated).
