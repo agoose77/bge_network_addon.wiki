@@ -4,5 +4,5 @@ RPC Calls are implemented as a notification message and a state copying operatio
 * Netmode - if the executing peer's netmode is equal to the target netmode, it will try to invoke the function call locally (see later conditions) otherwise it will request the remote peer to invoke the function call
 * Reliable - if the function call is dropped by the network, will the source peer attempt to resend the call
 * Netmode
-** Simulated - if the executing peer has a network role of SIMULATED_PROXY, this parameter must be enabled to permit execution of the function
-** Autonomous Proxy - if the executing peer has a network role of AUTONOMOUS_PROXY, it will be permitted to invoke the function call if the above conditions have been met, otherwise it will fall back to a simulated proxy (and hence the above condition now applies)
+* * Simulated - if the executing peer has a network role of SIMULATED_PROXY, this parameter must be enabled to permit execution of the function
+* * Autonomous Proxy - if the executing peer has a network role of AUTONOMOUS_PROXY, it will be permitted to invoke the function call if the above conditions have been met, otherwise it will fall back to a simulated proxy (and hence the above condition now applies)
