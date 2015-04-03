@@ -2,7 +2,7 @@ In order to make the most of the SCA logic brick system, the network system may 
 
 The message layer leverages two different forms of message, according to their prefixes
 
-==Unique Prefixes==
+##Unique Prefixes
 Unique prefixes require that the object sending the message is a network object instance.
 *CONTROLLER_ASSIGN - requests that the current pending connection is assigned a Pawn object with the name following the subject prefix
 *CONTROLLER_REASSIGN - requests that the current network object (pawn) that belongs to a controller is replaced with an object given by the name following the subject prefix
@@ -13,6 +13,6 @@ Unique prefixes require that the object sending the message is a network object 
 *GLOBAL_SIGNAL - notifies of the invocation of a global network signal
 *CALL - calls a method on the bound network object
 
-==General Prefixes==
+##General Prefixes
 *SET_NETMODE - initialises the network system with the named netmode {"SERVER", "CLIENT}. No network logic is run until this is sent
 *CONTROLLER_REQUEST - notifies that a new connection controller object requires a pawn instance (see CONTROLLER_ASSIGN or CONTROLLER_REASSIGN)
