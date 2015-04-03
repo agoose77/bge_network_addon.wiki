@@ -3,7 +3,10 @@ In order to make the most of the SCA logic brick system, the network system may 
 The message layer leverages two different forms of message, according to their prefixes
 
 ##Unique Prefixes
-Unique e prefixes require that the object sending the message is a network object instance.
+Unique prefixes require that the object sending the message is a network object instance.
+
+Example usage - "ON_INIT_somesubject"
+
 * CONTROLLER_ASSIGN - requests that the current pending connection is assigned a Pawn object with the name following the subject prefix
 * CONTROLLER_REASSIGN - requests that the current network object (pawn) that belongs to a controller is replaced with an object given by the name following the subject prefix
 * ON_INIT - directed message which is forwarded to the replacement (or new) pawn instance (either from CONTROLLER_ASSIGN or CONTROLLER_REASSIGN), used for initialisation / copying state from current pawn
