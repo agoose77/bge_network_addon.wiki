@@ -4,5 +4,6 @@ Only primitive Python types can be replicated using this panel. If the value typ
 
 
 #Interface
+![Interface](ATTR_main.jpg)
 * The speaker icon indicates whether a property is enabled for replication.
 * The "i" icon indicates whether a property should send a "NOTIFY" message when the client receives an update for this property (if it is replicated).
