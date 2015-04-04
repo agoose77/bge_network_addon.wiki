@@ -7,6 +7,7 @@ The message layer leverages two different forms of message, according to their p
 Unique prefixes require that the object sending the message is a network object instance.
 
 Example usage - "RPC_SendPos"
+
 ![Example RPC call](RPC_screen.PNG)
 
 * CONTROLLER_ASSIGN - requests that the current pending connection is assigned a Pawn object with the name following the subject prefix
