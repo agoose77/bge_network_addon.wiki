@@ -1,6 +1,8 @@
 #Introduction
 Despite the fact that this addon is inclined towards the logic brick system, it can be extended using network templates, where Python is required. Provided by default is the ability to run logic from a method without defining a controller to call such a method. 
 
+![Screen of template layout](TEMP_main.PNG)
+
 #Mixins And Inheritance
 Network templates can be used as mixins and inherited from as Python classes, as long as they can be resolved in by the python MRO. 
 
