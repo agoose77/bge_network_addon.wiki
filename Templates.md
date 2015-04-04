@@ -6,6 +6,8 @@ Despite the fact that this addon is inclined towards the logic brick system, it 
 #Mixins And Inheritance
 Network templates can be used as mixins and inherited from as Python classes, as long as they can be resolved in by the python MRO. 
 
+The final class is built and inspected for parameters within the GUI (see template attributes)
+
 #Example template
 ```python
 from game_system.signals import *
