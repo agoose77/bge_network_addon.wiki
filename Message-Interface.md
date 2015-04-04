@@ -6,7 +6,8 @@ The message layer leverages two different forms of message, according to their p
 ##Unique Prefixes
 Unique prefixes require that the object sending the message is a network object instance.
 
-Example usage - "ON_INIT_somesubject"
+Example usage - "RPC_SendPos"
+![Example RPC call](RPC_screen.png)
 
 * CONTROLLER_ASSIGN - requests that the current pending connection is assigned a Pawn object with the name following the subject prefix
 * CONTROLLER_REASSIGN - requests that the current network object (pawn) that belongs to a controller is replaced with an object given by the name following the subject prefix
