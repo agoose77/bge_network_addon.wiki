@@ -20,5 +20,5 @@ Example usage - "RPC_SendPos"
 * CALL - calls a method on the bound network object
 
 ##General Prefixes
-* SET_NETMODE - initialises the network system with the named netmode {"SERVER", "CLIENT}. No network logic is run until this is sent
+* SET_NETMODE - initialises the network system with the named netmode {"server", "client}. No network logic is run until this is sent
 * CONTROLLER_REQUEST - notifies that a new connection controller object requires a pawn instance (see CONTROLLER_ASSIGN or CONTROLLER_REASSIGN)
