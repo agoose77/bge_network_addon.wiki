@@ -29,7 +29,7 @@ Python will then install the required packages.
 If you do _not_ have Python installed, then you must find the site-packages folder of the Blender Python install, 
 > 2.74\python\lib\site-packages
 
-and extract the relevant sub-packages into that directory (listed in setup.py)
+and copy the following packages (listed in setup.py) from the download directory
 * network
 * bge_game_system
 * game_system
