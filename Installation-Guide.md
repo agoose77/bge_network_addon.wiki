@@ -48,12 +48,9 @@ If this fails, then a bug report should be [made here](https://github.com/agoose
 Following the same steps as above, download the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases), but *you must download the named zip file*, `bge_network_addon-X.X.X`
 ![Download releases page](addon_download.JPG)
 
-Rename the downloaded zip to a new name without the version number
-![Rename downloaded zip](rename.JPG)
-
 Open a Blender instance, and navigate to the addons panel in the User Preferences window.
 Click the `install from file button`
 ![Install prompt window](install_prompt.JPG)
 
-Select the bge_network_addon_(...).zip and install it. If this succeeds, the addon will have a checkbox next to it, and can be enabled. 
+Select the bge_network_addon-X.X.X.zip and install it. If this succeeds, the addon will have a checkbox next to it, and can be enabled. 
 If this fails, then a bug report should be [made here](https://github.com/agoose77/bge_network_addon/issues).
