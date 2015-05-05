@@ -45,7 +45,7 @@ If this fails, then a bug report should be [made here](https://github.com/agoose
 
 ***
 
-Following the same steps as above, download the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases)
+Following the same steps as above, download the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases) (`Source code (zip)`)
 ![Download releases page](addon_download.JPG)
 
 Rename the downloaded zip to a new name without the version number
