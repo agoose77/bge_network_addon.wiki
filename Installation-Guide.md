@@ -1,4 +1,5 @@
 To install the network addon, you must first install the networking component, hosted on GitHub at https://github.com/agoose77/PyAuthServer
+
 ![Network home-page](main_page.JPG)
 
 ***
