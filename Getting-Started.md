@@ -1,0 +1,1 @@
+Once the addon has been installed (see the [[Installation Guide]]
