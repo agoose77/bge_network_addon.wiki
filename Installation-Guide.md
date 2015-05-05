@@ -1,3 +1,4 @@
+# Download the network component
 To install the network addon, you must first install the networking component, hosted on GitHub at https://github.com/agoose77/PyAuthServer
 
 ![Network home-page](main_page.JPG)
@@ -36,7 +37,7 @@ and copy the following packages (listed in setup.py) from the download directory
 We can omit the other folders; they're optional.
 
 ***
-
+# Download the addon
 Now, the addon can be installed. At this stage, check that the above stages were successful, by launching a Python interpreter (or Blender instance, switching to the Python console window), and executing
 `import network`
 
