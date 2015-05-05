@@ -52,5 +52,5 @@ Open a Blender instance, and navigate to the addons panel in the User Preference
 Click the `install from file button`
 ![Install prompt window](install_prompt.JPG)
 
-Select the bge_network_addon-X.X.X.zip and install it. If this succeeds, the addon will have a checkbox next to it, and can be enabled. 
+Select `bge_network_addon-X.X.X.zip` and install it. If this succeeds, the addon will have a checkbox next to it, and can be enabled. 
 If this fails, then a bug report should be [made here](https://github.com/agoose77/bge_network_addon/issues).
