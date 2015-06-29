@@ -40,8 +40,8 @@ We can omit the other folders; they're optional.
 
 ***
 # Download the addon
-Now, the addon can be installed. Following the same steps as above, download the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases), but *you must download the named zip file*, `bge_network_addon-X.X.X`
-![Download releases page](addon_download.JPG)
+Now, the addon can be installed. *Download the download the named zip file*, `bge_network_addon-X.X.X` from the latest release that we found earlier
+![Latest release entry](addon_latest.JPG)
  
  ***
  
