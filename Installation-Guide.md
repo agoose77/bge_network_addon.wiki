@@ -3,12 +3,14 @@ To install the network addon, you must first install the networking component, h
 
 ![Network home-page](main_page.JPG)
 
-***
-Find the [releases page](https://github.com/agoose77/PyAuthServer/releases),
-![Header bar](header.JPG)
 
-and click the `Source code (zip)` button to download a zip file of the latest networking code.
+***
+
+First, navigate to the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases)
+![Latest release entry](addon_latest.JPG)
+Then, follow the link to the "network dependancy"
 ![Latest release entry](latest.JPG)
+For this release, click the `Source code (zip)` button to download a zip file of the latest networking code.
 
 ***
 
@@ -38,19 +40,23 @@ We can omit the other folders; they're optional.
 
 ***
 # Download the addon
-Now, the addon can be installed. At this stage, check that the above stages were successful, by launching a Python interpreter (or Blender instance, switching to the Python console window), and executing
+Now, the addon can be installed. Following the same steps as above, download the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases), but *you must download the named zip file*, `bge_network_addon-X.X.X`
+![Download releases page](addon_download.JPG)
+ 
+ ***
+ 
+ Open a Blender instance, and navigate to the addons panel in the User Preferences window.
+ Click the `install from file button`
+ ![Install prompt window](install_prompt.JPG)
+ 
+ Select `bge_network_addon-X.X.X.zip` and install it. If this succeeds, the addon will have a checkbox next to it, and can be enabled. 
+ If this fails, then a bug report should be [made here](https://github.com/agoose77/bge_network_addon/issues).
+
+***
+ 
+ At this stage, check that the above stages were successful, by launching a Python interpreter (or Blender instance, switching to the Python console window), and executing
 `import network`
 
 If this fails, then a bug report should be [made here](https://github.com/agoose77/PyAuthServer/issues).
 
 ***
-
-Following the same steps as above, download the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases), but *you must download the named zip file*, `bge_network_addon-X.X.X`
-![Download releases page](addon_download.JPG)
-
-Open a Blender instance, and navigate to the addons panel in the User Preferences window.
-Click the `install from file button`
-![Install prompt window](install_prompt.JPG)
-
-Select `bge_network_addon-X.X.X.zip` and install it. If this succeeds, the addon will have a checkbox next to it, and can be enabled. 
-If this fails, then a bug report should be [made here](https://github.com/agoose77/bge_network_addon/issues).
