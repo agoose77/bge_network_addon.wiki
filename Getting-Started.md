@@ -1,0 +1,3 @@
+Once the add-on has been installed (see the [[Installation Guide]]), a few steps are required for your game to get started.
+
+To be continued...
