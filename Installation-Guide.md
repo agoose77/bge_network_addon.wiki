@@ -26,6 +26,8 @@ Run Python with the following command:
 `python setup.py install`
 Python will then install the required packages.
 
+Finally, ensure your site-packages are in the %PythonPath% directory (environment variable).
+
 ***
 
 **If you do not have Python installed**, then you must find the site-packages folder of the Blender Python install, 
