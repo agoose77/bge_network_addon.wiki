@@ -19,7 +19,7 @@ Extract the zip file, and navigate to the directory with "network", "bge_game_sy
 
 ***
 
-**If you have Python installed locally** (outside of Blender), with the same major and minor version as the Blender Python console and the same architecture (64bit / 32bit), then it's easiest to install directly to the site packages. To do so, open a console window and navigate to the same directory as above
+**If you have Python installed locally** (outside of Blender), __with the same major and minor version as the Blender Python console and the same architecture (64bit / 32bit)__, then it's easiest to install directly to the site packages. To do so, open a console window and navigate to the same directory as above
 ![Directory in command prompt](dir_list.JPG)
 
 Run Python with the following command:
