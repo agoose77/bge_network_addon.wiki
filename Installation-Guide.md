@@ -32,8 +32,8 @@ Finally, ensure your site-packages are in the %PythonPath% directory (environmen
 
 ***
 
-**If you do not have Python installed**, then you must find the site-packages folder of the Blender Python install, 
-> 2.74\python\lib\site-packages
+**If you do not have Python installed**, then you must find the site-packages folder of the Blender Python install (where X.XX is the Blender version, e.g 2.75), 
+> X.XX\python\lib\site-packages
 
 and copy the following packages (listed in setup.py) from the download directory
 * network
