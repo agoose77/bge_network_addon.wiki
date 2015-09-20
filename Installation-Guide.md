@@ -9,7 +9,7 @@ To install the network addon, you must first install the networking component, h
 ***
 
 First, navigate to the latest release for the addon from the [releases page] (https://github.com/agoose77/bge_network_addon/releases)
-![Latest release entry](latest_addon_release.jpg)
+![Latest release entry](release_addon_latest_.png)
 Then, follow the link to the "network dependancy"
 ![Latest release entry](latest.JPG)
 For this release, click the `Source code (zip)` button to download a zip file of the latest networking code.
