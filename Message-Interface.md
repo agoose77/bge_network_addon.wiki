@@ -10,15 +10,37 @@ Example usage - "RPC_SendPos"
 
 ![Example RPC call](RPC_screen.PNG)
 
-* CONTROLLER_ASSIGN - requests that the current pending connection is assigned a Pawn object with the name following the subject prefix
-* CONTROLLER_REASSIGN - requests that the current network object (pawn) that belongs to a controller is replaced with an object given by the name following the subject prefix
-* ON_INIT - directed message which is forwarded to the replacement (or new) pawn instance (either from CONTROLLER_ASSIGN or CONTROLLER_REASSIGN), used for initialisation / copying state from current pawn
-* RPC - requests / notifies of an RPC call invocation
-* NOTIFY - notifies that a network parameter has been updated. May be replaced with a property-changed sensor, but will ignore client-side property changes (which should rarely occur)
-* SIGNAL - notifies of the invocation of a context network signal
-* GLOBAL_SIGNAL - notifies of the invocation of a global network signal
-* CALL - calls a method on the bound network object
+## Scene messages
+`SCENE->` - Send / receive messages in the current scene. 
+Example subject `SCENE->some_message_type`.
 
-##General Prefixes
-* SET_NETMODE - initialises the network system with the named netmode {"server", "client}. No network logic is run until this is sent
-* CONTROLLER_REQUEST - notifies that a new connection controller object requires a pawn instance (see CONTROLLER_ASSIGN or CONTROLLER_REASSIGN)
+`NEW_PAWN=` - Assign new connection (player) with a pawn.
+Example subject `NEW_PAWN=Suzanne`
+
+`NEW_PAWN->` - Send message to newly created / reassigned pawn.
+Example subject `NEW_PAWN->set_red_team'
+
+## Global messages (across scenes)
+`NETMODE=` - Setup network system with particular netmode.
+Example subject `NETMODE=server`
+
+`CONNECT::` - Request connection of client to server.
+Example subject `CONNECT::localhost@1200
+
+`PAWN?` - Notification for new player connected
+
+## Network object messages (only network objects can send/receive them)
+`@` - Invoke / Receive rpc call.
+Example subject `@some_rpc_name`
+
+`!` - Notification of network attribute received. 
+Example subject `!some_attr_name`
+
+`SELF->` - Send / receive messages for the current network object (replicable).
+Example subject `SELF->some_message_type`
+
+`#` - Invoke a template method.
+Example subject `#some_func_name'
+
+`CHANGE_PAWN::` - Delete this pawn and add another pawn
+Example subject `CHANGE_PAWN::Suzanne_2`
