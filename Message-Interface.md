@@ -1,14 +1,28 @@
 #Introduction
-In order to make the most of the SCA logic brick system, the network system may be interacted with to/from the message layer. This is to ensure that controllers may be used without python code, and existing logic brick systems can be used with minimal changes. 
+In order to make the most of the SCA logic brick system, the network system may be interacted with to/from the message layer. However, although these messages _could_ be handled by a message listener (as in older versions), the one-frame delay that is caused by this arrangement creates problems for certain features. 
 
-The message layer leverages two different forms of message, according to their prefixes
+Consequently, the message interface for the network addon now uses special controllers and the message sensor/actuator.
 
-##Unique Prefixes
-Unique prefixes require that the object sending the message is a network object instance.
+To receive a network message (see below), only a message sensor with the appropriate subject is needed.
+To send a network message (also see below), both a Python module controller **and** a message actuator are needed.
 
-Example usage - "RPC_SendPos"
+## Network message controller paths
+* multiplayer.AND
+* multiplayer.NAND
+* multiplayer.OR
+* multiplayer.XOR
+* multiplayer.NOR
+* mutliplayer.XNOR
+* multiplayer.EXPRESSION("some_expression")
 
-![Example RPC call](RPC_screen.PNG)
+### `multiplayer.EXPRESSION("some_expression")`
+The expression controller is a special controller that uses a little hack to pass arguments from the module path.
+An example module path - `multiplayer.EXPRESSION("some_prop > 1")`.
+
+The speech marks are required, or the expression will fail, and any valid Python expression may be used. The game-object's properties are available in the evaluation namespace.
+
+# Message types
+The message layer leverages different forms of message, according to their prefixes
 
 ## Scene messages
 `SCENE->` - Send / receive messages in the current scene. 
