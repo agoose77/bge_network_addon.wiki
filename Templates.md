@@ -1,5 +1,5 @@
 #Introduction
-Despite the fact that this addon is inclined towards the logic brick system, it can be extended using network templates, where Python is required. Provided by default is the ability to run logic from a method without defining a controller to call such a method. 
+Despite the fact that this addon is inclined towards the logic brick system, it can be extended using a network template, where Python is required. 
 
 ![Screen of template layout](TEMP_main.PNG)
 
@@ -10,22 +10,24 @@ The final class is built and inspected for parameters within the GUI (see templa
 
 #Example template
 ```python
-from game_system.signals import *
-from game_system.entities import *
-from network.replicable import Replicable
-from mathutils import *
+from actors import SCAActor
+from game_system.coordinates import Vector
 
-class Movable(Actor):
-    
+class Movable(SCAActor):
+
+    def __init__(self, scene, unique_id, id_is_explicit=False):
+        super().__init__(scene, unique_id, id_is_explicit)
+
+        scene.messenger.subscribe("tick", self.on_tick)
+        
     def move(self):
-        """Callable method (using message subject "CALL_move" on a network object with the Movable class template)"""
+        """Callable method (using message subject "#move" on a network object with the Movable class template)"""
         # Update world position of object
         self.transform.world_position += Vector((0, 0.1, 0))
-
-        # Read value of game property
-        prop_value = self.bge_interface.get_property("prop")
         
-    @LogicUpdateSignal.on_global
-    def on_update(self, delta_time):
-        print(delta_time)
+    def on_tick(self):
+        # Read value of game property
+        prop_value = self.get_property("prop")
+
+        print("Tick!", prop_value)
 ```
