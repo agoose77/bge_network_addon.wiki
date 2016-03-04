@@ -3,9 +3,6 @@ Despite the fact that this addon is inclined towards the logic brick system, it 
 
 ![Screen of template layout](TEMP_main.PNG)
 
-#Mixins And Inheritance
-Network templates can be used as mixins and inherited from as Python classes, as long as they can be resolved in by the python MRO. 
-
 The final class is built and inspected for parameters within the GUI (see template attributes)
 
 #Example template
