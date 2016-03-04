@@ -1,5 +1,5 @@
 #Introduction
-RPC Calls are implemented as a notification message and a state copying operation (of game properties) between a server and client network objects. Whether either peer is able to replicate a function call on a remote peer depends upon a few parameters:
+Rpc Calls are implemented as a notification message and a state copying operation (of game properties) between a server and client network objects. Whether either peer is able to replicate a function call on a remote peer depends upon a few parameters:
 
 ![UI RPC interface](RPC_main.PNG)
 
@@ -9,4 +9,4 @@ If the caller has the same netmode as the target, it will try to invoke the func
 ## Reliable
 If the function call is dropped by the network, will the source peer attempt to resend the call?
 ## Simulated
-If the client has a network role of SIMULATED_PROXY, the RPC must be simulated to allow the function call to either be sent from or executed on the client.
+If the client has a network role of **SIMULATED_PROXY**, the rpc must be simulated to allow the function call to either be sent from or executed on the client.
