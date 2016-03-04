@@ -18,14 +18,14 @@ Example subject `SCENE->some_message_type`.
 Example subject `NEW_PAWN=Suzanne`
 
 `NEW_PAWN->` - Send message to newly created / reassigned pawn.
-Example subject `NEW_PAWN->set_red_team'
+Example subject `NEW_PAWN->set_red_team`
 
 ## Global messages (across scenes)
 `NETMODE=` - Setup network system with particular netmode.
 Example subject `NETMODE=server`
 
 `CONNECT::` - Request connection of client to server.
-Example subject `CONNECT::localhost@1200
+Example subject `CONNECT::localhost@1200`
 
 `PAWN?` - Notification for new player connected
 
@@ -40,7 +40,7 @@ Example subject `!some_attr_name`
 Example subject `SELF->some_message_type`
 
 `#` - Invoke a template method.
-Example subject `#some_func_name'
+Example subject `#some_func_name`
 
 `CHANGE_PAWN::` - Delete this pawn and add another pawn
 Example subject `CHANGE_PAWN::Suzanne_2`
